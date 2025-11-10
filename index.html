@@ -7,6 +7,17 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- 미답변 항목 사이드바 -->
+    <div id="missingSidebar" class="missing-sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-icon">📋</span>
+            <span class="sidebar-title">미답변 항목</span>
+        </div>
+        <div id="missingSidebarList" class="sidebar-list">
+            <p class="sidebar-empty">모든 항목에 답변하셨습니다!</p>
+        </div>
+    </div>
+
     <div class="container">
         <header>
             <h1>매매 메타인지 체크리스트</h1>
@@ -361,6 +372,21 @@
             <div class="result-grade" id="result-grade"></div>
             <div class="result-description" id="result-description"></div>
             <button class="reset-btn" onclick="location.reload()">다시 평가하기</button>
+        </div>
+    </div>
+
+    <!-- 미답변 항목 모달 -->
+    <div id="warningModal" class="warning-modal-overlay">
+        <div class="warning-modal-box">
+            <div class="warning-modal-header">
+                <div class="warning-modal-icon">⚠️</div>
+                <div class="warning-modal-title">답변하지 않은 항목이 있습니다</div>
+            </div>
+            <div class="warning-modal-description">
+                모든 항목에 답변해주셔야 정확한 결과를 확인할 수 있습니다.
+            </div>
+            <div id="unansweredList" class="warning-unanswered-list"></div>
+            <button class="warning-modal-button" onclick="closeWarningModal()">확인</button>
         </div>
     </div>
 
